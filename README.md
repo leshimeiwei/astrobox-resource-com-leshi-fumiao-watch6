@@ -1,2 +1,13 @@
-# astrobox-resource-com-leshi-fumiao-watch6
-欢乐斗地主 · Redmi Watch 6 单机版 · AstroBox 免费发布仓库
+# 欢乐斗地主
+
+适用于小米穿戴设备的免费单机快应用。三种玩法共 14 个场次，支持点按和横滑选牌、记牌器、托管与续局。战绩和牌局保存在本机。
+
+| 机型 | 屏幕 | 安装包 |
+| --- | --- | --- |
+| REDMI Watch 6 | 432 × 514 | [0.3.2](downloads/Watch6_HLDDZ_0.3.2.rpk) |
+| REDMI Watch 5、REDMI Watch 5 eSIM | 432 × 514 | [0.3.3](downloads/HLDDZ_Watch5_0.3.3.rpk) |
+| 小米手环 9 Pro、小米手环 10 Pro | 336 × 480 | [0.3.3](downloads/HLDDZ_BandPro_0.3.3.rpk) |
+
+请按设备选择安装包。各版本沿用同一应用标识和签名。手环版单独排布了手牌、出牌按钮、倒计时和记牌器。
+
+本应用为非官方单机作品。欢乐豆仅用于本机计分，不可充值或兑换。
