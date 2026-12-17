@@ -23,10 +23,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "0.3.2",
-      "file_name": "downloads/Watch6_HLDDZ_0.3.2.rpk",
-      "versionCode": 5,
+      "version": "0.3.4",
+      "file_name": "downloads/HLDDZ_Watch6_0.3.4.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "0.3.4",
+          "content": "修复进入「版本」后「游戏」「桌布」等文字消失的问题。应用图标改为圆形。在「设置 → 游戏」新增屏幕常亮开关，默认关闭，转入后台或退出时恢复系统息屏。本版更换了签名证书，尚未验证旧版覆盖安装及存档保留。若更新失败，请保留旧版，卸载可能清除本机存档。"
+        },
         {
           "version": "0.3.2",
           "content": "Redmi Watch 6 首发版。修复闹钟偶尔缺少秒数的问题，最后 5 秒变色提醒。每局随机分配两位电脑牌友的昵称，续局保留原名。在「设置 → 版本」加入免责声明。"
@@ -34,10 +38,14 @@
       ]
     },
     "xmrw5": {
-      "version": "0.3.3",
-      "file_name": "downloads/HLDDZ_Watch5_0.3.3.rpk",
-      "versionCode": 6,
+      "version": "0.3.4",
+      "file_name": "downloads/HLDDZ_Watch5_0.3.4.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "0.3.4",
+          "content": "修复进入「版本」后「游戏」「桌布」等文字消失的问题。应用图标改为圆形。在「设置 → 游戏」新增屏幕常亮开关，默认关闭，转入后台或退出时恢复系统息屏。本版更换了签名证书，尚未验证旧版覆盖安装及存档保留。若更新失败，请保留旧版，卸载可能清除本机存档。"
+        },
         {
           "version": "0.3.3",
           "content": "新增 REDMI Watch 5 适配。采用 432×514 全屏牌桌，扩大暂停、托管和返回的点击区域，调整底部头像位置。"
@@ -45,10 +53,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "0.3.3",
-      "file_name": "downloads/HLDDZ_Watch5_0.3.3.rpk",
-      "versionCode": 6,
+      "version": "0.3.4",
+      "file_name": "downloads/HLDDZ_Watch5_0.3.4.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "0.3.4",
+          "content": "修复进入「版本」后「游戏」「桌布」等文字消失的问题。应用图标改为圆形。在「设置 → 游戏」新增屏幕常亮开关，默认关闭，转入后台或退出时恢复系统息屏。本版更换了签名证书，尚未验证旧版覆盖安装及存档保留。若更新失败，请保留旧版，卸载可能清除本机存档。"
+        },
         {
           "version": "0.3.3",
           "content": "新增 REDMI Watch 5 eSIM 适配。采用 432×514 全屏牌桌，扩大暂停、托管和返回的点击区域，调整底部头像位置。"
@@ -56,10 +68,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.3.3",
-      "file_name": "downloads/HLDDZ_BandPro_0.3.3.rpk",
-      "versionCode": 6,
+      "version": "0.3.4",
+      "file_name": "downloads/HLDDZ_BandPro_0.3.4.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "0.3.4",
+          "content": "修复进入「版本」后「游戏」「桌布」等文字消失的问题。应用图标改为圆形。在「设置 → 游戏」新增屏幕常亮开关，默认关闭，转入后台或退出时恢复系统息屏。本版更换了签名证书，尚未验证旧版覆盖安装及存档保留。若更新失败，请保留旧版，卸载可能清除本机存档。"
+        },
         {
           "version": "0.3.3",
           "content": "新增 小米手环 9 Pro 适配。采用 336×480 竖屏布局，单独排布双排手牌、出牌按钮、倒计时和记牌器，按手环屏幕尺寸重制图片。"
@@ -67,10 +83,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.3.3",
-      "file_name": "downloads/HLDDZ_BandPro_0.3.3.rpk",
-      "versionCode": 6,
+      "version": "0.3.4",
+      "file_name": "downloads/HLDDZ_BandPro_0.3.4.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "0.3.4",
+          "content": "修复进入「版本」后「游戏」「桌布」等文字消失的问题。应用图标改为圆形。在「设置 → 游戏」新增屏幕常亮开关，默认关闭，转入后台或退出时恢复系统息屏。本版更换了签名证书，尚未验证旧版覆盖安装及存档保留。若更新失败，请保留旧版，卸载可能清除本机存档。"
+        },
         {
           "version": "0.3.3",
           "content": "新增 小米手环 10 Pro 适配。采用 336×480 竖屏布局，单独排布双排手牌、出牌按钮、倒计时和记牌器，按手环屏幕尺寸重制图片。"
