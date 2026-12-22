@@ -1,32 +1,31 @@
-# 欢乐斗地主 0.4.1
+# 欢乐斗地主 0.4.2
 
 适用于小米穿戴设备的免费单机快应用。
 
-**更新前请注意**　本版启用独立存档，从 0 豆、青铜 IV 开始，旧版欢乐豆、战绩和未完成的牌局不会转入。建议先打完手头这局。若设备拒绝覆盖安装，请保留旧版，卸载可能会清除本机数据。
+**更新提示**　从 0.4.1 覆盖更新可保留欢乐豆、段位、装扮和未完成对局，续局按新倍数结算。0.3.x 的旧存档不会转入。建议直接覆盖安装。若设备拒绝更新，请保留旧版，卸载可能清除本机数据。
 
-## 0.4.1 更新内容
+## 0.4.2 更新内容
 
-- 新增四人斗地主、12 关残局、炸弹派对、闪电对局和自由练习。
-- 细分段位，提升排位对手难度。只有高级场计入排位，娱乐玩法不影响段位和欢乐豆。
-- 商城可用欢乐豆兑换头像、昵称和牌桌，新增游戏内银行。
-- 优化滑动选牌、头像显示和残局布局，补充四人局王炸提示。
-- 新增小米手环 10 NFC 版、11 标准版和 11 NFC 版适配。
+- 修复三人局加倍后，炸弹、王炸过早封顶和提示与结算不一致的问题。
+- 每名农民与地主单独结算，农民各最高 64 倍，地主合计最高 128 倍。
+- 放弃常规局按当前倍数扣豆，最低按 8 倍算。确认页显示实际扣豆数，余额最低为负 1,000 豆。
+- 优化手表和手环上的倍数、封顶提示及大额结算数字。
 
 ## 下载安装
 
 | 设备 | 布局 | 安装包 |
 | --- | --- | --- |
-| REDMI Watch 6 | 方屏 | [0.4.1](downloads/HLDDZ_Watch6_0.4.1.rpk) |
-| REDMI Watch 5 | 方屏 | [0.4.1](downloads/HLDDZ_Watch5_0.4.1.rpk) |
-| REDMI Watch 5 eSIM | 方屏 | [0.4.1](downloads/HLDDZ_Watch5_0.4.1.rpk) |
-| 小米手环 9 Pro | 竖屏 | [0.4.1](downloads/HLDDZ_BandPro_0.4.1.rpk) |
-| 小米手环 10 Pro | 竖屏 | [0.4.1](downloads/HLDDZ_BandPro_0.4.1.rpk) |
-| 小米手环 10 标准版 | 横屏，顶部朝左 | [0.4.1](downloads/HLDDZ_Band10_11_0.4.1.rpk) |
-| 小米手表 S5 46mm | 圆屏 | [0.4.1](downloads/HLDDZ_S5_0.4.1.rpk) |
-| 小米手表 S5 41mm | 圆屏 | [0.4.1](downloads/HLDDZ_S5_0.4.1.rpk) |
-| 小米手环 10 NFC 版 | 横屏，顶部朝左 | [0.4.1](downloads/HLDDZ_Band10_11_0.4.1.rpk) |
-| 小米手环 11 标准版 | 横屏，顶部朝左 | [0.4.1](downloads/HLDDZ_Band10_11_0.4.1.rpk) |
-| 小米手环 11 NFC 版 | 横屏，顶部朝左 | [0.4.1](downloads/HLDDZ_Band10_11_0.4.1.rpk) |
+| REDMI Watch 6 | 方屏 | [0.4.2](downloads/HLDDZ_Watch6_0.4.2.rpk) |
+| REDMI Watch 5 | 方屏 | [0.4.2](downloads/HLDDZ_Watch5_0.4.2.rpk) |
+| REDMI Watch 5 eSIM | 方屏 | [0.4.2](downloads/HLDDZ_Watch5_0.4.2.rpk) |
+| 小米手环 9 Pro | 竖屏 | [0.4.2](downloads/HLDDZ_BandPro_0.4.2.rpk) |
+| 小米手环 10 Pro | 竖屏 | [0.4.2](downloads/HLDDZ_BandPro_0.4.2.rpk) |
+| 小米手环 10 标准版 | 横屏，顶部朝左 | [0.4.2](downloads/HLDDZ_Band10_11_0.4.2.rpk) |
+| 小米手表 S5 46mm | 圆屏 | [0.4.2](downloads/HLDDZ_S5_0.4.2.rpk) |
+| 小米手表 S5 41mm | 圆屏 | [0.4.2](downloads/HLDDZ_S5_0.4.2.rpk) |
+| 小米手环 10 NFC 版 | 横屏，顶部朝左 | [0.4.2](downloads/HLDDZ_Band10_11_0.4.2.rpk) |
+| 小米手环 11 标准版 | 横屏，顶部朝左 | [0.4.2](downloads/HLDDZ_Band10_11_0.4.2.rpk) |
+| 小米手环 11 NFC 版 | 横屏，顶部朝左 | [0.4.2](downloads/HLDDZ_Band10_11_0.4.2.rpk) |
 
 ## 从第一局开始
 
