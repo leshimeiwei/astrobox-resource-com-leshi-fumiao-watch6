@@ -3,20 +3,19 @@
     "id": "com.leshi.fumiao.watch6",
     "restype": "quick_app",
     "name": "欢乐斗地主",
-    "description": "欢乐经典、经典叫分、不洗牌，随时和电脑牌友来一局。支持滑动选牌、记牌器、托管、续局和可选的屏幕常亮。\n\n0.4.2 更新内容\n• 修复三人局加倍后，炸弹、王炸过早封顶和提示与结算不一致的问题。\n• 每名农民与地主单独结算，农民各最高 64 倍，地主合计最高 128 倍。\n• 放弃常规局按当前倍数扣豆，最低按 8 倍算。确认页显示实际扣豆数，余额最低为负 1,000 豆。\n• 优化手表和手环上的倍数、封顶提示及大额结算数字。\n\n从 0.4.1 覆盖更新可保留欢乐豆、段位、装扮和未完成对局，续局按新倍数结算。0.3.x 的旧存档不会转入。\n\n只有高级场计入排位。四人斗地主、12 关残局等娱乐玩法不计段位和欢乐豆。\n\n入门场、初级场不限余额，普通场需 5,000 豆，高级场需扣除未还本金后满 50,000 豆。四人局使用两副牌，王炸需要两张大王和两张小王。\n\n手环 10、11 标准版与 NFC 版顶部朝左横屏游玩，9 Pro 和 10 Pro 竖屏游玩。\n\n非官方离线单机作品，不提供联机对战。欢乐豆和银行仅用于本地游戏，不涉及真实借贷、充值或兑换。",
+    "description": "欢乐经典、经典叫分、不洗牌，随时和电脑牌友来一局。支持滑动选牌、记牌器、托管、续局和可选的屏幕常亮。\n\n0.4.3 更新内容\n• 设置中新增娱乐模式，提供更轻松的对手、高倍率和顶级场。正常和娱乐模式分别存档。\n• 正常模式高级场排位倍数不封顶。银行新增保险箱、收支记录和提前还款。\n• 精简更多玩法，优化记牌器、手环操作和大额数字显示，更新圆形图标。\n\n从 0.4.2 更新时请直接覆盖安装，保留本机进度。请勿先卸载。首次开启娱乐模式时，若检测到可用的旧版备份，可选择导入娱乐档。\n\n小米手环 10、11 标准版与 NFC 版顶部朝左横屏游玩，9 Pro 和 10 Pro 竖屏游玩。四人局使用两副牌，集齐四张王才是王炸。\n\n非官方免费离线单机作品，不提供联机对战。欢乐豆和银行仅用于本地游戏，不涉及真实借贷、充值或兑换。",
     "preview": [
       "media/02-four.jpg",
       "media/04-stages.jpg",
       "media/06-shop.jpg",
-      "media/03-rank.jpg",
       "media/09-band.jpg",
+      "media/03-rank.jpg",
       "media/01-lobby.jpg",
-      "media/07-watch5.jpg",
-      "media/08-band-pro.jpg",
-      "media/10-round.jpg",
-      "media/05-copyright.jpg"
+      "media/11-watch-rect.gif",
+      "media/12-watch-round.gif",
+      "media/13-band-capsule.gif"
     ],
-    "icon": "media/icon.png",
+    "icon": "media/icon.webp",
     "cover": "media/cover.jpg",
     "author": [
       {
@@ -28,9 +27,9 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Watch6_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Watch6_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -51,9 +50,9 @@
       ]
     },
     "xmrw5": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Watch5_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Watch5_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -74,9 +73,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Watch5_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Watch5_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -97,9 +96,9 @@
       ]
     },
     "xmb9p": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_BandPro_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_BandPro_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -120,9 +119,9 @@
       ]
     },
     "xmb10p": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_BandPro_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_BandPro_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -143,9 +142,9 @@
       ]
     },
     "xmb10": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Band10_11_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Band10_11_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -162,9 +161,9 @@
       ]
     },
     "xmws5": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_S5_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_S5_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -181,9 +180,9 @@
       ]
     },
     "xmws541": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_S5_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_S5_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -200,9 +199,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Band10_11_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Band10_11_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -215,9 +214,9 @@
       ]
     },
     "xmb11": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Band10_11_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Band10_11_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
@@ -230,9 +229,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.4.2",
-      "file_name": "downloads/HLDDZ_Band10_11_0.4.2.rpk",
-      "versionCode": 10,
+      "version": "0.4.3",
+      "file_name": "downloads/HLDDZ_Band10_11_0.4.3.rpk",
+      "versionCode": 14,
       "updatelogs": [
         {
           "version": "0.4.2",
